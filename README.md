@@ -10,7 +10,7 @@ I develop applied AI and web projects in smart mobility, computer vision, and ed
 
 ### Mwasalaty Express
 
-An AI-powered smart mobility project that I founded and built as its sole developer. The project placed **third at the TechFront Hackathon** at Arab Open University. I filed a patent application with Egypt’s Academy of Scientific Research and Technology.
+An AI-powered smart mobility project that I founded and built as its sole developer. The project placed **third at the TechFront Hackathon** at Arab Open University. Its copyright deposit is registered with EGIPA.
 
 [Project repository](https://github.com/nassergamale1-sketch/Mwasalaty_EX)
 
